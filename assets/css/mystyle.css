@@ -1,0 +1,57 @@
+body{
+    text-align: center;
+    margin: 0px;
+    padding: 0px;
+    background-color: aqua;
+    
+}
+
+.form container{
+    width: 400px;
+    background-color: white;
+    margin: 50px auto;
+    padding: 25px;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgb(0, 0, 1);
+}
+.form container h2{
+    text-align: center;
+    margin-bottom: 5px;
+}
+.form container p{
+    text-align: center;
+    color: grey;
+    margin-bottom: 20px;
+}
+.form .form-group{
+    margin-bottom: 15px;
+
+}
+form-group label{
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+.form-group input
+.form-group select
+.form-group text area{
+    width: 100px;
+    pad: 10px;
+    border-radius: 5px;
+    border: ipx solid #ccc;
+}
+.form-group textarea{
+    resize: none;
+    height: 80px;
+
+}
+.button{
+    width: 100px;
+    background-color: blue;
+    color: wheat;
+    border: none;
+    padding: 12px;
+    font-size: i6px;
+    border-radius: 5px;
+    cursor: pointer;
+}
